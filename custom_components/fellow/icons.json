@@ -1,6 +1,7 @@
 {
   "entity": {
     "sensor": {
+      "firmware_version": { "default": "mdi:chip" },
       "chime_volume": { "default": "mdi:volume-high" },
       "total_brews": { "default": "mdi:counter" },
       "total_water_volume": { "default": "mdi:cup-water" },

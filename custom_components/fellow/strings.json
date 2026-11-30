@@ -78,6 +78,7 @@
   },
   "entity": {
     "sensor": {
+      "firmware_version": { "name": "Installed firmware version" },
       "chime_volume": { "name": "Chime volume" },
       "total_brews": { "name": "Total brews" },
       "total_water_volume": { "name": "Total water volume" },

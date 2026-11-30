@@ -35,6 +35,15 @@ PARALLEL_UPDATES = 0
 
 # Standard sensors: (api_key, translation_key, unit, device_class, state_class, entity_category, disabled_default)
 STANDARD_SENSORS = [
+    (
+        "firmwareVersion",
+        "firmware_version",
+        None,
+        None,
+        None,
+        EntityCategory.DIAGNOSTIC,
+        False,
+    ),
     ("chimeVolume", "chime_volume", None, None, None, EntityCategory.DIAGNOSTIC, True),
     (
         "totalBrewingCycles",

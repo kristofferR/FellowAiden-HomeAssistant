@@ -162,6 +162,7 @@ The **Fellow Aiden** coffee brewer. No other Fellow products are supported.
 | Sensor | Current profile | The active or most recently used brew profile. |
 | Sensor | Next scheduled brew | Next enabled schedule, including profile, water, and repeat days. |
 | Sensor | Basket | Which basket is inserted: single serve, batch, or missing. |
+| Sensor | Installed firmware version | Firmware version reported by the brewer. |
 | Sensor | Chime volume | Device chime setting (diagnostic, disabled by default). |
 | Binary sensor | Brewing | Whether the brewer is running. |
 | Binary sensor | Carafe | Whether the carafe is present. |
