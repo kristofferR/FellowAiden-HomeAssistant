@@ -46,6 +46,11 @@
       "too_fast": "El intervalo de actualización debe ser de al menos 10 segundos."
     }
   },
+  "entity": {
+    "sensor": {
+      "firmware_version": { "name": "Versión de firmware instalada" }
+    }
+  },
   "services": {
     "create_profile": {
       "name": "Crear Perfil de Preparación",
